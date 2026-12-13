@@ -397,7 +397,7 @@ export default function OverviewTab({
 
           <div className="lg:col-span-5 relative min-h-[240px] bg-slate-100">
             <img
-              src="/hero-school.jpg"
+              src={`${import.meta.env.BASE_URL}hero-school.jpg`}
               alt="M S KARKEND BOYS smart campus courtyard"
               className="w-full h-full object-cover"
             />
